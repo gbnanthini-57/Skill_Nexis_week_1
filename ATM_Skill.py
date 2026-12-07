@@ -1,9 +1,3 @@
-"""Mini Project (W1): Simple ATM Simulator
-- PIN-based login
-- Check balance, deposit, withdraw
-- One function for each operation
-"""
-
 CORRECT_PIN = "1234"
 MAX_ATTEMPTS = 3
 balance = 5000.0
